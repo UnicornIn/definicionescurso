@@ -1,0 +1,75 @@
+.faq {
+  padding: 120px 48px;
+  background: var(--crema);
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionHeader {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 80px;
+  margin-bottom: 60px;
+  align-items: start;
+}
+
+.sectionLabel {
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-weight: 500;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-accent);
+}
+
+.sectionTitle {
+  font-family: var(--font-titles);
+  font-weight: 300;
+  font-size: clamp(36px, 4.5vw, 60px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.sectionTitle em {
+  font-family: var(--font-titles);
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+.list {
+  max-width: 860px;
+  margin: 60px auto 0;
+}
+
+.item {
+  border-bottom: 1px solid var(--linea);
+  padding: 32px 0;
+}
+
+.item h4 {
+  font-family: var(--font-titles);
+  font-weight: 400;
+  font-size: 22px;
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+
+.item p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--gris);
+}
+
+@media (max-width: 720px) {
+  .faq {
+    padding: 80px 24px;
+  }
+  .sectionHeader {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

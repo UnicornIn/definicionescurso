@@ -1,0 +1,42 @@
+.quoteDivider {
+  padding: 120px 48px;
+  text-align: center;
+  background: var(--crema);
+  position: relative;
+}
+
+.mark {
+  font-family: var(--font-titles);
+  font-size: 120px;
+  color: var(--color-accent);
+  line-height: 1;
+  opacity: 0.4;
+  margin-bottom: -20px;
+}
+
+.blockquote {
+  font-family: var(--font-titles);
+  font-weight: 300;
+  font-size: clamp(28px, 3.5vw, 44px);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  max-width: 820px;
+  margin: 0 auto 32px;
+  color: var(--negro);
+}
+
+.blockquote em {
+  font-family: var(--font-titles);
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+.cite {
+  font-family: var(--font-body);
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gris);
+  font-weight: 500;
+}

@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-titles: 'Antonio', sans-serif;
+  --font-body: 'Avenir', 'Avenir Next', 'Nunito Sans', 'Century Gothic', sans-serif;
+
+  --color-accent: #F198C0;
+  --rosa-palido: #FAF5F7;
+  --rosa-papel: #F5EBEE;
+  --crema: #FFFFFF;
+  --negro: #1A1515;
+  --gris: #6B5F61;
+  --gris-claro: #B9AEB0;
+  --linea: #E6D9DC;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 300;
+  color: var(--negro);
+  background: var(--rosa-palido);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
